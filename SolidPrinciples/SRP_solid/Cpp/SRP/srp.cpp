@@ -1,7 +1,7 @@
 #include<bits/stdc++.h>
 using namespace std;
 
-//product class represent any item of any Ecommerce.
+//product class represent any item of any Ecommerce. (Ecommerce class)
 class Product{
     public:
     double price;
